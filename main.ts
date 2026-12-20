@@ -8,6 +8,10 @@ const entry =
   'Sorry, boss: my calendar reminded me so politely I assumed it ' +
   'was optional; it ended before my confidence arrived.';
 
+// Draft notes: the excuse has to sound sayable to a boss, so it
+// stays apologetic and blames tone rather than technology. A polite
+// reminder reading as optional is recognisable, and confidence
+// arriving late mirrors the employee arriving late.
 // Gate cap: 150 characters; brief also limits to 20 words.
 const cap = 150;
 if ([...entry].length > cap) {
