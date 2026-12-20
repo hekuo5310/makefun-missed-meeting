@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Revised: trimmed to 19 words, inside the 20-word brief.
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = 'Sorry, boss: my calendar reminded me so politely I assumed it was optional; it ended before my confidence arrived.';
